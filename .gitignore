@@ -1,0 +1,7 @@
+book_embeddings.npy
+faiss_index.bin
+model/
+book_metadata.pkl
+book_titles.pkl
+sbert_embeddings.npy
+vae.pt 

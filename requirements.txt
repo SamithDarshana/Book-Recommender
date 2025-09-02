@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+sentence-transformers
+torch
+faiss-cpu
+fastapi
+uvicorn
+pydantic
+openai
+tqdm
+mlflow
+python-dotenv
